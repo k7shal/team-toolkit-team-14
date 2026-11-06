@@ -20,3 +20,11 @@ Hello! I am the second member of this team.
 - GitHub Desktop
 - Visual Studio Code
 - Code::Blocks
+
+## Technical Skills
+
+- Programming: C, Java, Python
+- Web Development: HTML, CSS, JavaScript, PHP
+- Database: MySQL
+- Development Tools: VS Code, Apache NetBeans, XAMPP
+- Version Control: Git and GitHub

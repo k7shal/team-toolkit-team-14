@@ -28,3 +28,9 @@ Hello! I am the second member of this team.
 - Database: MySQL
 - Development Tools: VS Code, Apache NetBeans, XAMPP
 - Version Control: Git and GitHub
+
+## Learning Goals
+- Improve problem-solving skills using C.
+- Gain practical experience with Git and GitHub.
+- Strengthen my understanding of software development.
+- Improve teamwork and collaboration skills.

@@ -39,8 +39,8 @@ The project also demonstrates issue linking using `Closes #Issue_Number`, branch
 
 ### 1. Merge Conflict Demonstration
 
-- Conflict Scenario:** During development, changes in `main.c` on the feature branches conflicted with updates already merged into `main`.
-- Conflict Identification:** GitHub displayed the message: "This branch has conflicts that must be resolved."
+- Conflict Scenario: During development, changes in `main.c` on the feature branches conflicted with updates already merged into `main`.
+- Conflict Identification: GitHub displayed the message: "This branch has conflicts that must be resolved."
 
 ### 2. Resolution Strategy & Execution
 

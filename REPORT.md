@@ -5,6 +5,8 @@ Team Members & Contributions
 | GitHub Username | Assigned Tasks / Contributions|Status |
 
 | k7shal | Team Lead, Basic Calculator, Unit Converter, GPA Calculator, To-Do List, Student Information Manager, Git workflow and project integration | Completed |
+
+
 | redwanahamedcse-goat | Team Member Profile, Quiz Game, Code Review and Pull Request Contributions | Completed |
 
 

@@ -12,12 +12,12 @@ Team Members & Contributions
 
 Completed Issues Summary
 
-- Calculator Feature:** Implemented basic arithmetic operations.
-- Unit Converter:** Implemented kilometer-to-meter and Celsius-to-Fahrenheit conversions.
-- Quiz Game:** Added a multiple-choice quiz with scoring and replay functionality.
-- GPA Calculator:** Implemented GPA calculation using grades and credit hours.
-- To-Do List:** Added, viewed, completed, and deleted tasks.
-- Student Information Manager:** Added and displayed student records containing ID, name, and CGPA.
+- Calculator Feature: Implemented basic arithmetic operations.
+- Unit Converter: Implemented kilometer-to-meter and Celsius-to-Fahrenheit conversions.
+- Quiz Game: Added a multiple-choice quiz with scoring and replay functionality.
+- GPA Calculator: Implemented GPA calculation using grades and credit hours.
+- To-Do List: Added, viewed, completed, and deleted tasks.
+- Student Information Manager: Added and displayed student records containing ID, name, and CGPA.
 
 All assigned issues were completed and closed under the `v1.0` milestone.
 

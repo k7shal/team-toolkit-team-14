@@ -62,7 +62,6 @@ int main() {
             }
             printf("Result: %.2f\n", result);
         }
-
         else if (choice == 3) {
             total = 0;
             totalCredit = 0;
